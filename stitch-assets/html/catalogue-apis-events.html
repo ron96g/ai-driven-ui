@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-error": "#ffffff",
+              "primary-fixed": "#ffd9e1",
+              "inverse-on-surface": "#ffecef",
+              "on-tertiary-fixed": "#002204",
+              "on-primary-fixed-variant": "#8e0047",
+              "inverse-surface": "#3e2b30",
+              "on-secondary-fixed": "#3f001c",
+              "outline": "#8f6f76",
+              "on-secondary-fixed-variant": "#881547",
+              "on-primary": "#ffffff",
+              "secondary-fixed": "#ffd9e1",
+              "on-error-container": "#93000a",
+              "tertiary-fixed": "#8afb89",
+              "primary-container": "#e20074",
+              "outline-variant": "#e3bdc5",
+              "on-tertiary-container": "#f5ffee",
+              "on-tertiary": "#ffffff",
+              "surface-bright": "#fff8f8",
+              "surface": "#fff8f8",
+              "on-tertiary-fixed-variant": "#005313",
+              "surface-dim": "#f0d3d9",
+              "on-primary-fixed": "#3f001c",
+              "tertiary-fixed-dim": "#6ede70",
+              "surface-container-lowest": "#ffffff",
+              "error": "#ba1a1a",
+              "inverse-primary": "#ffb1c6",
+              "secondary": "#a8305e",
+              "surface-container-high": "#ffe1e7",
+              "surface-container-highest": "#f9dbe1",
+              "primary-fixed-dim": "#ffb1c6",
+              "on-secondary": "#ffffff",
+              "primary": "#b5005b",
+              "surface-tint": "#ba005e",
+              "tertiary": "#006b1b",
+              "surface-container": "#ffe8ec",
+              "tertiary-container": "#008725",
+              "secondary-fixed-dim": "#ffb1c6",
+              "background": "#fff8f8",
+              "on-secondary-container": "#750139",
+              "error-container": "#ffdad6",
+              "on-background": "#27171b",
+              "surface-variant": "#f9dbe1",
+              "on-surface-variant": "#5b3f46",
+              "secondary-container": "#ff75a3",
+              "on-surface": "#27171b",
+              "on-primary-container": "#fffbfa",
+              "surface-container-low": "#fff0f2"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-magenta-gradient {
+            background: linear-gradient(135deg, #b5005b 0%, #e20074 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopNavBar Execution -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-stone-950/80 backdrop-blur-xl shadow-sm shadow-[#27171b]/5 h-16 flex justify-between items-center px-8">
+<div class="flex items-center gap-8">
+<span class="text-2xl font-black text-[#E20074] italic font-headline">DevLuminary</span>
+<div class="hidden md:flex gap-6 items-center">
+<a class="font-headline font-bold tracking-tight text-stone-600 dark:text-stone-400 hover:text-[#E20074] transition-colors active:scale-95 duration-200" href="#">Dashboard</a>
+<a class="font-headline font-bold tracking-tight text-[#E20074] border-b-2 border-[#E20074] pb-1 transition-colors active:scale-95 duration-200" href="#">Catalogue</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-sm">search</span>
+<input class="bg-surface-container-lowest border-none ring-1 ring-outline-variant/10 focus:ring-primary-container rounded-lg pl-10 pr-4 py-1.5 text-sm w-64 transition-all" placeholder="Search specs..." type="text"/>
+</div>
+<button class="p-2 rounded-full hover:bg-[#f9dbe1]/30 text-stone-600 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 rounded-full hover:bg-[#f9dbe1]/30 text-stone-600 transition-colors">
+<span class="material-symbols-outlined">help_outline</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest overflow-hidden border border-outline-variant/20">
+<img alt="Developer Profile" class="w-full h-full object-cover" data-alt="Professional developer profile avatar icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrWcgRtRA4REYqESJV6V6YBQqHISERRpBNDks1kG3IHsPP2-caerSy6KUNJivfDS-RJmJ3DtyBIxikLkEmF-KCRJGj4a3yq71-xQNc7Mz7b1n1JqoH2nS1BfWTw51sknC3Q_ITYUYZ33ib-ZAu3JTkSQ2kI3Wv1d9bHs3zOPmby2TXfU_J2IFC09PynI0gOYUw2uFNhqhAs-Ir-2VADmoHEja--mpaRHlIz__6gRT_hGRKrDqJIDG65n0S0z8pmApS2MBH5W3KAWLg"/>
+</div>
+</div>
+</nav>
+<div class="fixed top-16 w-full bg-gradient-to-b from-[#fff0f2] to-transparent h-1 z-40"></div>
+<main class="pt-24 pb-12 px-8 max-w-7xl mx-auto">
+<!-- Header Section (Editorial) -->
+<header class="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="max-w-2xl">
+<span class="font-label text-xs font-bold tracking-[0.1em] text-primary uppercase mb-2 block">Technical Inventory</span>
+<h1 class="font-headline text-5xl font-extrabold tracking-tight text-on-surface mb-4">Catalogue</h1>
+<p class="text-on-surface-variant text-lg leading-relaxed">
+                    Explore and integrate with our high-performance API specifications and event-driven architectures. All schemas are strictly typed and editorial-grade.
+                </p>
+</div>
+<div class="flex gap-2 p-1 bg-surface-container-low rounded-xl">
+<button class="px-6 py-2 bg-white shadow-sm rounded-lg text-sm font-semibold text-primary transition-all">All</button>
+<button class="px-6 py-2 hover:bg-white/50 rounded-lg text-sm font-semibold text-on-surface-variant transition-all">APIs</button>
+<button class="px-6 py-2 hover:bg-white/50 rounded-lg text-sm font-semibold text-on-surface-variant transition-all">Events</button>
+</div>
+</header>
+<!-- Search & Filter Controls -->
+<section class="mb-8 grid grid-cols-1 md:grid-cols-4 gap-4">
+<div class="md:col-span-2 relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-primary">search</span>
+<input class="w-full bg-surface-container-lowest border-none border-b-2 border-outline-variant/10 focus:border-primary-container py-4 pl-12 pr-4 text-on-surface font-body rounded-xl shadow-sm" placeholder="Filter by name, tag, or version..." type="text"/>
+</div>
+<div class="relative">
+<select class="w-full bg-surface-container-lowest border-none border-b-2 border-outline-variant/10 focus:border-primary-container py-4 px-4 text-on-surface font-body rounded-xl shadow-sm appearance-none">
+<option>Sort by: Newest</option>
+<option>Alphabetical</option>
+<option>Recently Updated</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant">expand_more</span>
+</div>
+<button class="flex items-center justify-center gap-2 bg-surface-container-highest text-primary font-bold py-4 px-6 rounded-xl hover:bg-[#f9dbe1] transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined">tune</span>
+                Advanced Filters
+            </button>
+</section>
+<!-- Results Grid (Bento/Asymmetric Feel) -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Featured Card -->
+<div class="md:col-span-8 group cursor-pointer">
+<div class="h-full bg-white rounded-xl p-8 shadow-sm hover:shadow-xl hover:shadow-primary/5 transition-all relative overflow-hidden flex flex-col justify-between min-h-[320px]">
+<div class="absolute top-0 right-0 w-64 h-64 bg-gradient-to-br from-primary-container/10 to-transparent rounded-full -mr-20 -mt-20 blur-3xl"></div>
+<div>
+<div class="flex items-center justify-between mb-6">
+<span class="bg-tertiary-container/10 text-tertiary px-3 py-1 rounded-full text-xs font-bold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+                                Stable
+                            </span>
+<span class="font-label text-xs font-medium text-on-surface-variant">v2.4.0 • Updated 2h ago</span>
+</div>
+<h3 class="font-headline text-3xl font-bold mb-3 text-on-surface group-hover:text-primary transition-colors">Core Payments REST API</h3>
+<p class="text-on-surface-variant max-w-md mb-6 leading-relaxed">Our primary gateway for processing multi-currency transactions, subscriptions, and reconciliation with millisecond latency.</p>
+</div>
+<div class="flex items-center gap-3">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-white bg-surface-container-high flex items-center justify-center text-[10px] font-bold">JD</div>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-surface-container-high flex items-center justify-center text-[10px] font-bold">AS</div>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-surface-container-high flex items-center justify-center text-[10px] font-bold">+4</div>
+</div>
+<span class="text-xs text-on-surface-variant font-medium">Maintained by FinTech Ops</span>
+</div>
+</div>
+</div>
+<!-- Side Card 1 -->
+<div class="md:col-span-4 group cursor-pointer">
+<div class="h-full bg-surface-container-low rounded-xl p-6 shadow-sm hover:shadow-md transition-all border border-transparent hover:border-outline-variant/30">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+<span class="font-label text-xs font-bold text-secondary mb-2 block uppercase tracking-wider">Event Stream</span>
+<h3 class="font-headline text-xl font-bold mb-2 text-on-surface">User Lifecycle Events</h3>
+<p class="text-sm text-on-surface-variant mb-6">Webhook &amp; Kafka schemas for registration, auth changes, and account deletion hooks.</p>
+<div class="pt-4 border-t border-outline-variant/10 flex justify-between items-center">
+<span class="text-xs font-mono bg-surface-container-lowest px-2 py-1 rounded">AsyncAPI 2.0</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Regular Grid Items -->
+<div class="md:col-span-4 group cursor-pointer">
+<div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all">
+<div class="flex justify-between items-start mb-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">storage</span>
+</div>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-1 rounded text-[10px] font-bold">v1.0-beta</span>
+</div>
+<h3 class="font-headline text-lg font-bold mb-2">Inventory GraphQL</h3>
+<p class="text-sm text-on-surface-variant mb-4">Real-time SKU tracking and warehouse management schema.</p>
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded-md bg-tertiary/10 text-tertiary text-[10px] font-bold uppercase">GraphQL</span>
+<span class="px-2 py-0.5 rounded-md bg-primary/10 text-primary text-[10px] font-bold uppercase">Internal</span>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 group cursor-pointer">
+<div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all">
+<div class="flex justify-between items-start mb-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">shield</span>
+</div>
+<span class="bg-tertiary-container/10 text-tertiary px-2 py-1 rounded text-[10px] font-bold">Stable</span>
+</div>
+<h3 class="font-headline text-lg font-bold mb-2">IAM Identity Provider</h3>
+<p class="text-sm text-on-surface-variant mb-4">OAuth2 and OIDC discovery endpoints for global auth services.</p>
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded-md bg-primary/10 text-primary text-[10px] font-bold uppercase">OpenAPI 3.1</span>
+<span class="px-2 py-0.5 rounded-md bg-secondary/10 text-secondary text-[10px] font-bold uppercase">Critical</span>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 group cursor-pointer">
+<div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all">
+<div class="flex justify-between items-start mb-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">notifications_active</span>
+</div>
+<span class="bg-error-container/10 text-error px-2 py-1 rounded text-[10px] font-bold">Deprecated</span>
+</div>
+<h3 class="font-headline text-lg font-bold mb-2">Legacy Email Dispatch</h3>
+<p class="text-sm text-on-surface-variant mb-4">Old SMTP relay endpoints. Migration to CloudEvents recommended.</p>
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded-md bg-surface-variant text-on-surface-variant text-[10px] font-bold uppercase">Legacy</span>
+</div>
+</div>
+</div>
+<!-- Large Promotional Card -->
+<div class="md:col-span-12">
+<div class="bg-gradient-to-r from-primary to-primary-container rounded-xl p-8 text-on-primary flex flex-col md:flex-row items-center justify-between gap-8 relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<svg height="100%" preserveaspectratio="none" viewbox="0 0 100 100" width="100%">
+<defs>
+<pattern height="10" id="grid" patternunits="userSpaceOnUse" width="10">
+<path d="M 10 0 L 0 0 0 10" fill="none" stroke="currentColor" stroke-width="0.5"></path>
+</pattern>
+</defs>
+<rect fill="url(#grid)" height="100%" width="100%"></rect>
+</svg>
+</div>
+<div class="relative z-10 max-w-xl">
+<h2 class="font-headline text-3xl font-extrabold mb-4">Missing a Specification?</h2>
+<p class="opacity-90 mb-6">Our automated discovery tool can scan your repository and generate OpenAPI or AsyncAPI definitions in seconds. Maintain consistency across the entire organization.</p>
+<button class="bg-white text-primary px-8 py-3 rounded-lg font-bold text-sm shadow-xl active:scale-95 transition-all">Submit New Spec</button>
+</div>
+<div class="relative z-10 hidden lg:block">
+<div class="w-64 h-64 glass-panel border border-white/20 rounded-2xl flex flex-col p-4 shadow-2xl">
+<div class="flex gap-2 mb-4">
+<div class="w-3 h-3 rounded-full bg-white/30"></div>
+<div class="w-3 h-3 rounded-full bg-white/30"></div>
+<div class="w-3 h-3 rounded-full bg-white/30"></div>
+</div>
+<div class="space-y-3">
+<div class="h-2 w-3/4 bg-white/20 rounded"></div>
+<div class="h-2 w-1/2 bg-white/20 rounded"></div>
+<div class="h-2 w-5/6 bg-white/20 rounded"></div>
+<div class="h-12 w-full bg-white/10 rounded flex items-center justify-center border border-white/10 italic text-xs">generating_schema...</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination (Minimal Editorial Style) -->
+<footer class="mt-16 flex items-center justify-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<div class="flex items-center gap-1 font-headline font-bold">
+<span class="w-10 h-10 flex items-center justify-center rounded-full bg-primary text-on-primary">1</span>
+<span class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container cursor-pointer transition-colors">2</span>
+<span class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container cursor-pointer transition-colors">3</span>
+<span class="mx-2">...</span>
+<span class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container cursor-pointer transition-colors">12</span>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</footer>
+</main>
+</body></html>

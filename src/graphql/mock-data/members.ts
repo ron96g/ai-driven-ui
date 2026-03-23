@@ -1,0 +1,58 @@
+export const mockMembers = [
+  {
+    id: "member-1",
+    name: "Alex Rivera",
+    role: "Lead Architect",
+    avatarUrl: null,
+    accessLevel: "ADMIN",
+  },
+  {
+    id: "member-2",
+    name: "Sarah Chen",
+    role: "DevOps Engineer",
+    avatarUrl: null,
+    accessLevel: "MEMBER",
+  },
+  {
+    id: "member-3",
+    name: "Marcus Thorne",
+    role: "SRE",
+    avatarUrl: null,
+    accessLevel: "MEMBER",
+  },
+  {
+    id: "member-4",
+    name: "Liam Vance",
+    role: "Backend Engineer",
+    avatarUrl: null,
+    accessLevel: "ON_CALL",
+  },
+  {
+    id: "member-5",
+    name: "Priya Kapoor",
+    role: "Frontend Engineer",
+    avatarUrl: null,
+    accessLevel: "MEMBER",
+  },
+  {
+    id: "member-6",
+    name: "Jordan Ellis",
+    role: "Platform Engineer",
+    avatarUrl: null,
+    accessLevel: "MEMBER",
+  },
+  {
+    id: "member-7",
+    name: "Mei Tanaka",
+    role: "Data Engineer",
+    avatarUrl: null,
+    accessLevel: "ADMIN",
+  },
+  {
+    id: "member-8",
+    name: "Carlos Reyes",
+    role: "Mobile Lead",
+    avatarUrl: null,
+    accessLevel: "ON_CALL",
+  },
+];

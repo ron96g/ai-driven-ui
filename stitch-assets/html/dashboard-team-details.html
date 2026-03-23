@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Team Details | DevLuminary</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-error": "#ffffff",
+              "primary-fixed": "#ffd9e1",
+              "inverse-on-surface": "#ffecef",
+              "on-tertiary-fixed": "#002204",
+              "on-primary-fixed-variant": "#8e0047",
+              "inverse-surface": "#3e2b30",
+              "on-secondary-fixed": "#3f001c",
+              "outline": "#8f6f76",
+              "on-secondary-fixed-variant": "#881547",
+              "on-primary": "#ffffff",
+              "secondary-fixed": "#ffd9e1",
+              "on-error-container": "#93000a",
+              "tertiary-fixed": "#8afb89",
+              "primary-container": "#e20074",
+              "outline-variant": "#e3bdc5",
+              "on-tertiary-container": "#f5ffee",
+              "on-tertiary": "#ffffff",
+              "surface-bright": "#fff8f8",
+              "surface": "#fff8f8",
+              "on-tertiary-fixed-variant": "#005313",
+              "surface-dim": "#f0d3d9",
+              "on-primary-fixed": "#3f001c",
+              "tertiary-fixed-dim": "#6ede70",
+              "surface-container-lowest": "#ffffff",
+              "error": "#ba1a1a",
+              "inverse-primary": "#ffb1c6",
+              "secondary": "#a8305e",
+              "surface-container-high": "#ffe1e7",
+              "surface-container-highest": "#f9dbe1",
+              "primary-fixed-dim": "#ffb1c6",
+              "on-secondary": "#ffffff",
+              "primary": "#b5005b",
+              "surface-tint": "#ba005e",
+              "tertiary": "#006b1b",
+              "surface-container": "#ffe8ec",
+              "tertiary-container": "#008725",
+              "secondary-fixed-dim": "#ffb1c6",
+              "background": "#fff8f8",
+              "on-background": "#27171b",
+              "surface-variant": "#f9dbe1",
+              "on-surface-variant": "#5b3f46",
+              "secondary-container": "#ff75a3",
+              "on-surface": "#27171b",
+              "on-primary-container": "#fffbfa",
+              "surface-container-low": "#fff0f2"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-border { border: none !important; }
+        .tonal-transition { transition: background-color 0.3s ease; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-stone-950/80 backdrop-blur-xl shadow-sm shadow-[#27171b]/5 flex justify-between items-center px-8 h-16">
+<div class="flex items-center gap-8">
+<span class="text-2xl font-black text-[#E20074] italic font-headline">DevLuminary</span>
+<div class="hidden md:flex gap-6 items-center">
+<a class="font-headline font-bold tracking-tight text-[#E20074] border-b-2 border-[#E20074] pb-1 duration-200" href="#">Dashboard</a>
+<a class="font-headline font-bold tracking-tight text-stone-600 dark:text-stone-400 hover:text-[#E20074] transition-colors duration-200" href="#">Catalogue</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative group hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="bg-surface-container-lowest border-none ring-1 ring-outline-variant/10 focus:ring-2 focus:ring-primary/20 rounded-xl pl-10 pr-4 py-1.5 text-sm w-64 transition-all" placeholder="Search..." type="text"/>
+</div>
+<button class="p-2 hover:bg-[#f9dbe1]/30 dark:hover:bg-[#E20074]/10 rounded-full transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-on-surface-variant">notifications</span>
+</button>
+<button class="p-2 hover:bg-[#f9dbe1]/30 dark:hover:bg-[#E20074]/10 rounded-full transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-on-surface-variant">help_outline</span>
+</button>
+<div class="h-8 w-8 rounded-full bg-surface-container-highest overflow-hidden ring-2 ring-primary-fixed ml-2">
+<img class="w-full h-full object-cover" data-alt="Developer Profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_xEUbkTl_U0vD9mvaCIQRnZSiCUrA_q7msl4uOU3uhLvBw4arc4k2uW7ako3cVg8JB7O9P3k_hNzHXzm5w_shDzmJwWq7u_TMUg6lsh4pp3yPz3XgZyFuh6Qh7oa3tzAsL3cscXy1p6YYWC6wx5Ucp3Bjo-1lyUd3QoxZ_56Mn-uqLrdeR4UykgaHTpVJgru11HnoZV0QzHa25m3PxaDuRpc7ewT-CJr47dTQSwm3dWHKRnonJb5zBram7ko5CCsh0LXUbqSUl4cl"/>
+</div>
+</div>
+</nav>
+<div class="fixed top-16 w-full h-1 bg-gradient-to-b from-[#fff0f2] to-transparent z-40"></div>
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-screen w-64 pt-20 flex flex-col gap-2 bg-[#fff0f2] dark:bg-stone-900 no-border tonal-transition z-30">
+<div class="px-8 mb-6">
+<h2 class="font-headline font-bold text-lg text-on-surface">Dashboard</h2>
+<p class="text-xs text-on-surface-variant/70 font-medium">Technical Operations</p>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="flex items-center gap-4 bg-white dark:bg-stone-800 text-[#E20074] rounded-l-full ml-4 pl-4 py-3 shadow-sm font-medium text-sm transition-transform active:scale-[0.98]" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">group</span>
+<span>Teams</span>
+</a>
+<a class="flex items-center gap-4 text-stone-500 dark:text-stone-400 ml-4 pl-4 py-3 font-medium text-sm hover:text-[#E20074] hover:translate-x-1 transition-transform active:scale-[0.98]" href="#">
+<span class="material-symbols-outlined">layers</span>
+<span>Applications</span>
+</a>
+<a class="flex items-center gap-4 text-stone-500 dark:text-stone-400 ml-4 pl-4 py-3 font-medium text-sm hover:text-[#E20074] hover:translate-x-1 transition-transform active:scale-[0.98]" href="#">
+<span class="material-symbols-outlined">fact_check</span>
+<span>Approvals</span>
+</a>
+</nav>
+</aside>
+<!-- Main Content Canvas -->
+<main class="pl-64 pt-24 min-h-screen bg-surface pr-8 pb-12">
+<div class="max-w-7xl mx-auto">
+<!-- Header Section: Asymmetrical Editorial Style -->
+<header class="flex flex-col md:flex-row justify-between items-end gap-8 mb-16">
+<div class="max-w-2xl">
+<nav class="flex items-center gap-2 text-xs font-label uppercase tracking-widest text-on-surface-variant mb-4">
+<span>Teams</span>
+<span class="material-symbols-outlined text-[10px]">chevron_right</span>
+<span class="text-primary font-bold">Cloud Infrastructure</span>
+</nav>
+<h1 class="font-headline text-5xl font-extrabold text-on-surface tracking-tighter mb-4 leading-none">
+                        Cloud <span class="text-primary-container italic">Infrastructure</span>
+</h1>
+<p class="text-lg text-on-surface-variant/80 font-body leading-relaxed max-w-xl">
+                        Core Platform Engineering responsible for AWS architecture, Kubernetes orchestration, and global traffic management. Maintaining 99.99% uptime for the DevLuminary ecosystem.
+                    </p>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center gap-2 px-6 py-3 bg-surface-container-highest text-on-secondary-container font-headline font-bold rounded-xl active:scale-95 transition-all">
+<span class="material-symbols-outlined text-sm">edit</span>
+                        Edit Team
+                    </button>
+<button class="flex items-center gap-2 px-6 py-3 bg-gradient-to-br from-primary to-primary-container text-on-primary font-headline font-bold rounded-xl shadow-lg shadow-primary/20 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-sm">person_add</span>
+                        Add Member
+                    </button>
+</div>
+</header>
+<!-- Bento Grid Content -->
+<div class="grid grid-cols-12 gap-6">
+<!-- Members List (Bento Span 8) -->
+<section class="col-span-12 lg:col-span-8 space-y-6">
+<div class="flex items-center justify-between">
+<h3 class="font-headline text-xl font-bold">Team Members <span class="text-on-surface-variant/40 font-normal ml-2">12</span></h3>
+<button class="text-primary text-sm font-bold flex items-center gap-1 hover:underline">View All <span class="material-symbols-outlined text-xs">arrow_forward</span></button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Member Card -->
+<div class="bg-surface-container-lowest p-5 rounded-2xl flex items-center gap-4 shadow-sm shadow-primary/5 hover:translate-y-[-2px] transition-all duration-300">
+<img class="w-12 h-12 rounded-full object-cover grayscale hover:grayscale-0 transition-all" data-alt="Team Member Avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByYO0f7lzwtGQi_SWNofpycZAJAhkmhBSiqYpHsbLg1JyknBC7t4cgjHuJ65R6E-dvd0XPW5CIsQlnBohe3ucJOD1JCNmyqpS207k_tGRy57y3qV8na-piUs9lIkGwegwXhZ1LojUBx_q7dpmGZZZxvdi9-6SpJLWn86PmLZsVE4ufTA6QXAfHjKDLHd5AMQr8slV5fEN5hQ_1zNMuqxVKN5yMvYPAUy0hpQlsgQmp3FA4fIyE1OYL-JGJFVGHJDT2s3jaRcOOiF7Q"/>
+<div class="flex-1">
+<h4 class="font-headline font-bold text-on-surface">Alex Rivera</h4>
+<p class="text-xs text-on-surface-variant font-label uppercase tracking-wider">Lead Architect</p>
+</div>
+<span class="px-2 py-1 bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-bold rounded-lg uppercase">Admin</span>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-2xl flex items-center gap-4 shadow-sm shadow-primary/5 hover:translate-y-[-2px] transition-all duration-300">
+<img class="w-12 h-12 rounded-full object-cover grayscale hover:grayscale-0 transition-all" data-alt="Team Member Avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoASzksgnxp-XGJrowsfQHkSGU26vkLp4Ubs1gQRycM86PEXdXuLikhajjFTsZfjzUb9TW20gZ0ET1YrHFfaHvKgGeWIfohcig698qicf7bvACEOoHgZQQioulc5crSNTufsTpzg4XdGvO8xEpJTaBlucH-oe-0ECPwrWFzW42TuzluP9Wz6YfExYoBBCUEKA05_CzI8v4ibHe8B5sxY8vKi7uwpMcEyC_RPI89TfmwzwqJkJP5dCDxnaf0mBhYG3dPfNxwy_-smcg"/>
+<div class="flex-1">
+<h4 class="font-headline font-bold text-on-surface">Sarah Chen</h4>
+<p class="text-xs text-on-surface-variant font-label uppercase tracking-wider">DevOps Engineer</p>
+</div>
+<span class="px-2 py-1 bg-surface-container-high text-on-surface-variant text-[10px] font-bold rounded-lg uppercase">Member</span>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-2xl flex items-center gap-4 shadow-sm shadow-primary/5 hover:translate-y-[-2px] transition-all duration-300">
+<img class="w-12 h-12 rounded-full object-cover grayscale hover:grayscale-0 transition-all" data-alt="Team Member Avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkQVtFoqa-5e-pDJV7DolC-bJbxlvNXfpQ9w-MkJKmrFi94zpWqnf6X058_qixXyYJHHRaWHPistviVCvQKkmnGJJkTdm8FllS1G3d2acrxIEqlGLew7D2FFhPfEX9t3s7D9ZZ5KRbB8xqvkotLzg8Jis-2B6ei3YXigH6KMGuUiD0jhvNzmqJBKFBz0UeqaqjoXyRmLxp4AbMzEB-FJxvOvmy_W7ruZvWNEqJsfTKtmx8jVqq9iyom-J0m6Is4L1OiZC9heaUEuLi"/>
+<div class="flex-1">
+<h4 class="font-headline font-bold text-on-surface">Marcus Thorne</h4>
+<p class="text-xs text-on-surface-variant font-label uppercase tracking-wider">SRE Specialist</p>
+</div>
+<span class="px-2 py-1 bg-surface-container-high text-on-surface-variant text-[10px] font-bold rounded-lg uppercase">Member</span>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-2xl flex items-center gap-4 shadow-sm shadow-primary/5 hover:translate-y-[-2px] transition-all duration-300">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-white font-headline font-bold">+9</div>
+<div class="flex-1">
+<h4 class="font-headline font-bold text-on-surface">Collaborators</h4>
+<p class="text-xs text-on-surface-variant font-label uppercase tracking-wider">Engineering Pool</p>
+</div>
+</div>
+</div>
+<!-- Owned Applications (Glassmorphism effect) -->
+<div class="pt-8 space-y-6">
+<h3 class="font-headline text-xl font-bold">Applications Owned</h3>
+<div class="space-y-3">
+<div class="group relative bg-white/40 backdrop-blur-md p-6 rounded-2xl ring-1 ring-outline-variant/10 flex items-center justify-between hover:bg-white/60 transition-all">
+<div class="flex items-center gap-4">
+<div class="p-3 bg-secondary-container/20 rounded-xl text-secondary">
+<span class="material-symbols-outlined">api</span>
+</div>
+<div>
+<h4 class="font-headline font-bold">Global-Traffic-Router</h4>
+<p class="text-sm text-on-surface-variant">Edge computing engine for low-latency routing.</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="text-right">
+<p class="text-xs font-label uppercase text-on-surface-variant">Status</p>
+<div class="flex items-center gap-1.5 text-tertiary">
+<div class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></div>
+<span class="text-sm font-bold">Healthy</span>
+</div>
+</div>
+<button class="p-2 hover:bg-surface-container-high rounded-full transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<div class="group relative bg-white/40 backdrop-blur-md p-6 rounded-2xl ring-1 ring-outline-variant/10 flex items-center justify-between hover:bg-white/60 transition-all">
+<div class="flex items-center gap-4">
+<div class="p-3 bg-primary-fixed/20 rounded-xl text-primary">
+<span class="material-symbols-outlined">database</span>
+</div>
+<div>
+<h4 class="font-headline font-bold">Kube-Auto-Scaler</h4>
+<p class="text-sm text-on-surface-variant">Dynamic scaling agent for multi-cloud clusters.</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="text-right">
+<p class="text-xs font-label uppercase text-on-surface-variant">Status</p>
+<div class="flex items-center gap-1.5 text-tertiary">
+<div class="w-2 h-2 rounded-full bg-tertiary"></div>
+<span class="text-sm font-bold">Healthy</span>
+</div>
+</div>
+<button class="p-2 hover:bg-surface-container-high rounded-full transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sidebar Content (Bento Span 4) -->
+<aside class="col-span-12 lg:col-span-4 space-y-8">
+<!-- Performance Metrics Card -->
+<div class="bg-gradient-to-br from-inverse-surface to-[#27171b] p-8 rounded-[2rem] text-white shadow-xl">
+<h4 class="font-headline font-bold text-lg mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-fixed-dim">query_stats</span>
+                            Monthly Uptime
+                        </h4>
+<div class="flex items-baseline gap-2 mb-2">
+<span class="text-4xl font-black font-headline">99.998</span>
+<span class="text-primary-fixed-dim font-bold text-xl">%</span>
+</div>
+<div class="w-full bg-white/10 h-1.5 rounded-full mb-6">
+<div class="bg-tertiary-fixed-dim h-full rounded-full w-[99%]"></div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<p class="text-xs text-on-surface-variant/60 uppercase font-label tracking-widest mb-1">Incidents</p>
+<p class="text-lg font-bold">0 Active</p>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant/60 uppercase font-label tracking-widest mb-1">Latency</p>
+<p class="text-lg font-bold">14ms avg</p>
+</div>
+</div>
+</div>
+<!-- Recent Approvals (Tonal transition, no borders) -->
+<div class="bg-surface-container-low p-6 rounded-[2rem] space-y-6">
+<div class="flex items-center justify-between">
+<h4 class="font-headline font-bold">Pending Approvals</h4>
+<span class="px-2 py-0.5 bg-primary/10 text-primary text-[10px] font-black rounded-full">3 NEW</span>
+</div>
+<div class="space-y-4">
+<!-- Approval Item -->
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-xl bg-white flex-shrink-0 flex items-center justify-center text-primary-container shadow-sm">
+<span class="material-symbols-outlined">rocket_launch</span>
+</div>
+<div class="flex-1">
+<h5 class="text-sm font-bold font-headline leading-tight">Prod-Deploy: API-Gateway</h5>
+<p class="text-xs text-on-surface-variant">Requested by Marcus • 2h ago</p>
+<div class="flex gap-2 mt-3">
+<button class="px-3 py-1.5 bg-tertiary-container text-white text-[11px] font-bold rounded-lg hover:brightness-110 transition-all">Approve</button>
+<button class="px-3 py-1.5 bg-surface-container-high text-on-surface-variant text-[11px] font-bold rounded-lg hover:bg-surface-dim transition-all">Deny</button>
+</div>
+</div>
+</div>
+<div class="h-px bg-outline-variant/20 mx-2"></div>
+<div class="flex gap-4 opacity-70">
+<div class="w-10 h-10 rounded-xl bg-white flex-shrink-0 flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined">vpn_key</span>
+</div>
+<div class="flex-1">
+<h5 class="text-sm font-bold font-headline leading-tight">Secret Rotation: DB-Vault</h5>
+<p class="text-xs text-on-surface-variant">Requested by System • 5h ago</p>
+<div class="flex gap-2 mt-3">
+<button class="px-3 py-1.5 bg-tertiary-container text-white text-[11px] font-bold rounded-lg hover:brightness-110 transition-all">Approve</button>
+<button class="px-3 py-1.5 bg-surface-container-high text-on-surface-variant text-[11px] font-bold rounded-lg hover:bg-surface-dim transition-all">Deny</button>
+</div>
+</div>
+</div>
+</div>
+<button class="w-full py-3 text-center text-primary font-bold text-xs uppercase tracking-widest hover:bg-primary/5 rounded-xl transition-colors">
+                            View All Requests
+                        </button>
+</div>
+<!-- Tags / Metadata -->
+<div class="px-4">
+<p class="text-xs font-label uppercase tracking-widest text-on-surface-variant/60 mb-3">Tech Stack</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant text-[11px] font-bold rounded-full">Kubernetes</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant text-[11px] font-bold rounded-full">AWS EKS</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant text-[11px] font-bold rounded-full">Terraform</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant text-[11px] font-bold rounded-full">Go</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant text-[11px] font-bold rounded-full">Istio</span>
+</div>
+</div>
+</aside>
+</div>
+</div>
+</main>
+<!-- Floating Action Button (FAB) - Suppression logic: Primary purpose matches Team view FAB -->
+<button class="fixed bottom-8 right-8 w-14 h-14 bg-gradient-to-br from-primary to-primary-container text-white rounded-2xl shadow-2xl shadow-primary/40 flex items-center justify-center group active:scale-95 transition-all">
+<span class="material-symbols-outlined text-3xl group-hover:rotate-90 transition-transform">add</span>
+</button>
+</body></html>
